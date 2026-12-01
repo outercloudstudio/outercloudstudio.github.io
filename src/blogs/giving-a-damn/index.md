@@ -1,5 +1,5 @@
 ---
-title: "On Giving a Damn"
+title: "Giving a Damn"
 description: "Musing about living."
 longDescription: "Sometimes I feel I have failed to meaningfully live. I know it now, just as I've known it before. Even though I've forgotten it in the past, and will likely forget it again."
 date: 2026-12-1
